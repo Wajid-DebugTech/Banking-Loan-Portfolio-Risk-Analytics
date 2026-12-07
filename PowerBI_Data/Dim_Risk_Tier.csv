@@ -1,0 +1,4 @@
+Risk_Tier,Risk_Tier_Order,Rule
+Low Risk,1,0-2 risk points
+Medium Risk,2,3-4 risk points
+High Risk,3,5+ risk points

@@ -1,0 +1,6 @@
+Status_Group,Status_Order,Is_Performing
+Repaid,1,Performing
+Current,2,Performing
+Late (Under 30 Days),3,Performing
+Non-Performing (31-120 Days Late),4,Non-Performing
+Defaulted,5,Non-Performing
